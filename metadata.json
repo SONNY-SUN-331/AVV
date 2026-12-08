@@ -1,0 +1,6 @@
+{
+  "name": "ARVVEV — Norwegian Woven Craft & Heritage Accessories",
+  "description": "Tradition, woven into everyday life. Contemporary everyday accessories rooted in documented Norwegian båndveving traditions from Agder.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
